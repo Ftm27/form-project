@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <title>فرم ثبت نام</title>
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>فرم ثبت نام</h2>
+
+      <form id="registerForm">
+        <div class="input-group">
+          <label>username</label>
+          <input type="text" id="username" placeholder="username" />
+        </div>
+
+        <div class="input-group">
+          <label>email</label>
+          <input type="email" id="email" placeholder="email" />
+        </div>
+
+        <div class="input-group">
+          <label>password</label>
+          <input type="password" id="password" placeholder="password" />
+        </div>
+
+        <div class="input-group">
+          <label>confirmPassword</label>
+          <input type="password" id="confirmPassword" />
+        </div>
+
+        <button type="submit">submit</button>
+
+        <p id="message"></p>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
